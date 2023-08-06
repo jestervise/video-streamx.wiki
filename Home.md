@@ -1,1 +1,1 @@
-Welcome to the chatgpt-at-home wiki!
+Welcome to the streamx wiki!
